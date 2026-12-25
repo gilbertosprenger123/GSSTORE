@@ -90,6 +90,57 @@ async function hashCPF(cpf, env) {
     .join("");
 }
 
+// Consulta o pagamento na MisticPay
+async function consultarMisticPay(transactionId, env) {
+  const response = await fetch(
+    "https://api.misticpay.com/api/transactions/check",
+    {
+      method: "POST",
+      headers: {
+        "Authorization": basicAuth(env),
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({ transactionId })
+    }
+  );
+
+  const result = await response.json();
+
+  if (!response.ok) {
+    throw new Error(
+      result.message || result.code || "Falha ao consultar a MisticPay."
+    );
+  }
+
+  const transaction =
+    result.transaction ||
+    result.data?.transaction ||
+    result.data ||
+    {};
+
+  return String(
+    transaction.transactionState ||
+    transaction.status ||
+    "PENDENTE"
+  ).toUpperCase();
+}
+
+// Atualiza o pedido sem rebaixar um pagamento já aprovado
+async function atualizarStatus(transactionId, status, env) {
+  const atual = await env.DB.prepare(
+    "SELECT status FROM pedidos WHERE transaction_id = ?"
+  ).bind(transactionId).first();
+
+  if (!atual) return;
+
+  const statusFinal =
+    atual.status === "COMPLETO" ? "COMPLETO" : status;
+
+  await env.DB.prepare(
+    "UPDATE pedidos SET status = ? WHERE transaction_id = ?"
+  ).bind(statusFinal, transactionId).run();
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") {
@@ -193,44 +244,35 @@ export default {
         const body = await request.json();
         const transactionId = String(body.transactionId || "").trim();
 
-        if (
-          !transactionId ||
-          (!transactionId.startsWith("GSSTORE-") && !/^\d+$/.test(transactionId))
-        ) {
+        if (!/^[A-Za-z0-9_-]{1,150}$/.test(transactionId)) {
           return json({ error: "Transação inválida." }, 400);
         }
 
-        const response = await fetch(
-          "https://api.misticpay.com/api/transactions/check",
-          {
-            method: "POST",
-            headers: {
-              "Authorization": basicAuth(env),
-              "Content-Type": "application/json"
-            },
-            body: JSON.stringify({ transactionId })
-          }
-        );
+        // Só permite consultar transações registradas na GSSTORE
+        const pedido = await env.DB.prepare(
+          "SELECT status FROM pedidos WHERE transaction_id = ?"
+        ).bind(transactionId).first();
 
-        const result = await response.json();
-
-        if (!response.ok) {
-          return json({
-            error: result.message || result.code || "Falha na consulta."
-          }, response.status);
+        if (!pedido) {
+          return json({ error: "Pedido não encontrado." }, 404);
         }
 
-        const transaction =
-          result.transaction || result.data?.transaction || {};
+        if (pedido.status === "COMPLETO") {
+          return json({ paid: true, status: "COMPLETO" });
+        }
 
-        const status = transaction.transactionState || "PENDENTE";
-        const paid = status === "COMPLETO";
+        const status = await consultarMisticPay(transactionId, env);
 
-        await env.DB.prepare(
-          "UPDATE pedidos SET status = ? WHERE transaction_id = ?"
-        ).bind(status, transactionId).run();
+        await atualizarStatus(transactionId, status, env);
 
-        return json({ paid, status });
+        const statusFinal = status === "COMPLETO"
+          ? "COMPLETO"
+          : status;
+
+        return json({
+          paid: statusFinal === "COMPLETO",
+          status: statusFinal
+        });
       }
 
       // HISTÓRICO DE COMPRAS POR NOME E CPF
@@ -248,21 +290,39 @@ export default {
         const nomeBusca = normalizarNome(name);
 
         const result = await env.DB.prepare(`
-          SELECT nome, plano, valor, status, criado_em
+          SELECT transaction_id, nome, plano, valor, status, criado_em
           FROM pedidos
           WHERE cpf_hash = ?
           ORDER BY criado_em DESC
-          LIMIT 50
+          LIMIT 20
         `).bind(cpfHash).all();
 
-        const pedidos = (result.results || [])
-          .filter(p => normalizarNome(p.nome) === nomeBusca)
-          .map(p => ({
+        const encontrados = (result.results || [])
+          .filter(p => normalizarNome(p.nome) === nomeBusca);
+
+        const pedidos = [];
+
+        // Reconsulta os pedidos pendentes na MisticPay
+        for (const p of encontrados) {
+          let status = p.status;
+
+          if (status !== "COMPLETO") {
+            try {
+              status = await consultarMisticPay(p.transaction_id, env);
+              await atualizarStatus(p.transaction_id, status, env);
+            } catch (error) {
+              // Se a consulta falhar, mantém o status salvo.
+              status = p.status;
+            }
+          }
+
+          pedidos.push({
             plano: p.plano,
             valor: p.valor,
-            status: p.status,
+            status,
             data: p.criado_em
-          }));
+          });
+        }
 
         return json({ pedidos });
       }
