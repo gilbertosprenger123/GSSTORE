@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090b12">
+  <title>GSSTORE | Loja Oficial</title>
+  <style>
+    :root{--bg:#030713;--panel:#071426;--panel2:#0b1d35;--gold:#16f51b;--text:#f7fbff;--muted:#a9c3dc;--line:#123b68;--green:#16f51b;--blue:#087bff;--cyan:#00d9ff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:radial-gradient(circle at 15% 0%,#003b8c 0,transparent 35%),radial-gradient(circle at 90% 20%,#003d26 0,transparent 30%),var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{border-bottom:1px solid var(--line);background:#090b12eF;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+    .nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-size:1.45rem;font-weight:900;letter-spacing:1px}.logo span{color:var(--green)}
+    nav{display:flex;gap:22px;color:var(--muted);font-size:.95rem}nav a:hover{color:var(--green)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(100deg,#12ed19,#00d9ff);color:#020812;font-weight:800;padding:13px 19px;border-radius:10px;border:0;cursor:pointer}
+    .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+    .hero{padding:82px 0 68px;text-align:center}
+    .eyebrow{display:inline-block;border:1px solid #087bff;color:var(--cyan);background:#061a35;padding:8px 13px;border-radius:30px;font-size:.82rem;font-weight:700}
+    h1{font-size:clamp(2.5rem,7vw,4.7rem);line-height:1.02;margin:22px 0 16px;letter-spacing:-2px}
+    h1 span{color:var(--green)}.hero p{max-width:650px;margin:0 auto 27px;color:var(--muted);font-size:1.1rem;line-height:1.65}
+    .hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--text);border:1px solid var(--line)}
+    section{padding:45px 0}.section-title{text-align:center;margin-bottom:28px}.section-title h2{font-size:2rem;margin:0 0 9px}.section-title p{color:var(--muted);margin:0}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+    .card{background:linear-gradient(145deg,#0b2342,#050d1c);border:1px solid var(--line);border-radius:17px;padding:23px;display:flex;flex-direction:column}
+    .card.featured{border-color:var(--green);box-shadow:0 0 30px #16f51b24}
+    .tag{color:var(--green);font-size:.75rem;font-weight:800;letter-spacing:1px;text-transform:uppercase}
+    .card h3{font-size:1.25rem;margin:10px 0 5px}.desc{color:var(--muted);font-size:.9rem;min-height:38px}
+    .price{font-size:2rem;font-weight:900;margin:18px 0 4px}.price small{font-size:.85rem;color:var(--muted);font-weight:500}
+    ul{padding-left:19px;color:var(--muted);line-height:1.9;flex:1}.card .btn{width:100%;margin-top:10px}
+    .note{text-align:center;color:var(--muted);font-size:.88rem;margin-top:20px}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.step{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:14px}
+    .number{color:var(--green);font-size:1.4rem;font-weight:900}.step h3{margin:8px 0}.step p{color:var(--muted);line-height:1.5;margin:0}
+    .contact{background:linear-gradient(120deg,#061b3b,#062516);border:1px solid #16f51b;border-radius:18px;padding:32px;text-align:center}
+    .contact p{color:var(--muted);line-height:1.6}.contact .btn{background:linear-gradient(100deg,#16f51b,#00d9ff);color:#020812}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.85rem;text-align:center;margin-top:45px}
+    @media(max-width:760px){nav{display:none}.cards,.steps{grid-template-columns:1fr}.hero{padding:62px 0 45px}.card{padding:20px}.desc{min-height:0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="logo" href="#">GS<span>STORE</span></a>
+  <nav><a href="#planos">Planos</a><a href="#como-comprar">Como comprar</a><a href="#contato">Contato</a></nav>
+  <a class="btn" href="https://wa.me/5551996237921?text=Ol%C3%A1%2C%20quero%20comprar%20na%20GSSTORE" target="_blank" rel="noopener">Comprar agora</a>
+</div></header>
+<main>
+  <section class="hero"><div class="wrap">
+    <span class="eyebrow">🎮 LOJA GSSTORE</span>
+    <h1>Seu acesso. <span>Do seu jeito.</span></h1>
+    <p>Confira os planos disponíveis da GSSTORE. Escolha a opção desejada e fale diretamente com nosso atendimento pelo WhatsApp para concluir seu pedido.</p>
+    <div class="hero-actions"><a class="btn" href="#planos">Ver planos e preços</a><a class="btn secondary" href="#contato">Falar com atendimento</a></div>
+  </div></section>
+
+  <section id="planos"><div class="wrap">
+    <div class="section-title"><h2>Planos disponíveis</h2><p>Escolha o plano ideal para você.</p></div>
+    <div class="cards">
+      <article class="card">
+        <span class="tag">Individual</span><h3>1 acesso · 1 dispositivo</h3><p class="desc">Planos individuais com diferentes períodos de acesso.</p>
+        <div class="price">A partir de R$ 20,00</div>
+        <label class="plan-label" for="individual-plan">Escolha o período:</label>
+        <select class="plan-select" id="individual-plan">
+          <option value="1 dia — R$ 20,00">1 dia — R$ 20,00</option>
+          <option value="7 dias — R$ 40,00">7 dias — R$ 40,00</option>
+          <option value="15 dias — R$ 70,00">15 dias — R$ 70,00</option>
+          <option value="30 dias — R$ 100,00">30 dias — R$ 100,00</option>
+        </select>
+        <a class="btn order" data-base="Plano individual — 1 dispositivo" data-select="individual-plan" href="#">Escolher este plano</a>
+      </article>
+      <article class="card">
+        <span class="tag">Multiacesso</span><h3>5 acessos · até 5 dispositivos</h3><p class="desc">Uma opção para utilizar em até cinco dispositivos.</p>
+        <div class="price">A partir de R$ 99,00</div>
+        <ul><li>15 dias — R$ 99,00</li><li>30 dias — R$ 149,00</li><li>Até 5 dispositivos</li></ul>
+        <label class="plan-label" for="multi-plan">Escolha o período:</label>
+        <select class="plan-select" id="multi-plan">
+          <option value="15 dias — R$ 99,00">15 dias — R$ 99,00</option>
+          <option value="30 dias — R$ 149,00">30 dias — R$ 149,00</option>
+        </select>
+        <a class="btn order" data-base="Plano 5 acessos — até 5 dispositivos" data-select="multi-plan" href="#">Escolher este plano</a>
+      </article>
+    </div>
+    <p class="note">Pagamento via PIX. Confirme disponibilidade e condições com o atendimento antes de pagar.</p>
+  </div></section>
+
+  <section id="como-comprar"><div class="wrap">
+    <div class="section-title"><h2>Como comprar</h2><p>É simples e rápido.</p></div>
+    <div class="steps">
+      <div class="step"><div class="number">01</div><h3>Escolha seu plano</h3><p>Veja os períodos e selecione a opção que deseja.</p></div>
+      <div class="step"><div class="number">02</div><h3>Chame no WhatsApp</h3><p>Envie o plano escolhido para nosso atendimento.</p></div>
+      <div class="step"><div class="number">03</div><h3>Confirme seu pedido</h3><p>Confira os dados, a disponibilidade e as instruções de pagamento.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contato"><div class="wrap"><div class="contact">
+    <span class="eyebrow">ATENDIMENTO GSSTORE</span><h2>Vamos fechar seu pedido?</h2>
+    <p>Fale com a GSSTORE pelo WhatsApp: <strong>(51) 99623-7921</strong></p>
+    <a class="btn" href="https://api.whatsapp.com/send?phone=5551996237921&text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20GSSTORE" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+  </div></div></section>
+</main>
+<footer><div class="wrap">© 2026 GSSTORE. Todos os direitos reservados.</div></footer>
+<script>
+  const whatsappNumber = "5551996237921";
+  const checkout = document.createElement("div");
+  checkout.id = "pix-checkout";
+  checkout.style.cssText = "display:none;position:fixed;inset:0;background:#000c;z-index:20;overflow:auto;padding:20px";
+  checkout.innerHTML = `<div style="max-width:460px;margin:5vh auto;background:#071426;color:#fff;border:1px solid #16f51b;border-radius:18px;padding:24px;font-family:Arial"><button id="pix-close" style="float:right;background:none;color:#fff;border:0;font-size:25px">×</button><h2 style="color:#16f51b">Finalizar pedido GSSTORE</h2><div id="pix-form"><p id="pix-plan-label"></p><label>Seu nome</label><input id="pix-name" autocomplete="name" style="display:block;width:100%;padding:13px;margin:7px 0 14px;border-radius:8px"><label>CPF do pagador</label><input id="pix-cpf" inputmode="numeric" maxlength="14" placeholder="Somente números" style="display:block;width:100%;padding:13px;margin:7px 0 14px;border-radius:8px"><button id="pix-generate" class="btn" style="width:100%">Gerar PIX</button></div><div id="pix-result" style="display:none;text-align:center"><p id="pix-status">Aguardando pagamento...</p><img id="pix-qr" alt="QR Code PIX" style="width:230px;max-width:100%;background:white;padding:8px;border-radius:10px"><textarea id="pix-copy" readonly style="width:100%;min-height:90px;margin:12px 0;padding:10px"></textarea><button id="pix-copy-btn" class="btn" style="width:100%">Copiar PIX copia e cola</button><p style="color:#a9c3dc;font-size:13px">Esta tela verifica o pagamento automaticamente. Não feche até confirmar.</p></div><p id="pix-error" style="color:#ff7777"></p></div>`;
+  document.body.appendChild(checkout);
+  let selected = null, currentTransaction = null, pollTimer = null;
+  const $ = id => document.getElementById(id);
+  function closeCheckout(){ checkout.style.display="none"; if(pollTimer) clearInterval(pollTimer); }
+  $("pix-close").onclick=closeCheckout;
+  document.querySelectorAll("a.order").forEach(button=>{
+    button.addEventListener("click", e=>{
+      e.preventDefault();
+      const select=document.getElementById(button.dataset.select);
+      const planText=select.value;
+      const match=planText.match(/(1 dia|7 dias|15 dias|30 dias).*R\$\s*([0-9.,]+)/i);
+      const price=match ? Number(match[2].replace('.','').replace(',','.')) : 0;
+      let planId;
+      if(button.dataset.select==="individual-plan") planId=({"1 dia": "individual_1","7 dias":"individual_7","15 dias":"individual_15","30 dias":"individual_30"})[planText.split(" — ")[0]];
+      else planId=planText.startsWith("15 dias")?"multi_15":"multi_30";
+      selected={planId, label:button.dataset.base+" — "+planText, price};
+      $("pix-plan-label").textContent=selected.label+" | R$ "+price.toFixed(2).replace('.',',');
+      $("pix-form").style.display="block"; $("pix-result").style.display="none"; $("pix-error").textContent=""; checkout.style.display="block";
+    });
+  });
+  $("pix-generate").onclick=async()=>{
+    $("pix-error").textContent="";
+    const payerName=$("pix-name").value.trim();
+    const payerDocument=$("pix-cpf").value.replace(/\D/g,"");
+    if(payerName.length<2 || payerDocument.length!==11){ $("pix-error").textContent="Informe seu nome e CPF com 11 números."; return; }
+    $("pix-generate").disabled=true; $("pix-generate").textContent="Gerando PIX...";
+    try{
+      const r=await fetch("/api/create",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({planId:selected.planId,payerName,payerDocument})});
+      const data=await r.json(); if(!r.ok) throw new Error(data.error||"Não foi possível gerar o PIX.");
+      currentTransaction=data.transactionId;
+      $("pix-form").style.display="none"; $("pix-result").style.display="block";
+      $("pix-copy").value=data.copyPaste||"";
+      if(data.qrCodeBase64) $("pix-qr").src=data.qrCodeBase64; else if(data.qrcodeUrl) $("pix-qr").src=data.qrcodeUrl; else $("pix-qr").style.display="none";
+      $("pix-status").textContent="PIX gerado. Aguardando confirmação do banco...";
+      pollTimer=setInterval(checkPayment,5000);
+    }catch(err){ $("pix-error").textContent=err.message; }
+    finally{ $("pix-generate").disabled=false; $("pix-generate").textContent="Gerar PIX"; }
+  };
+  $("pix-copy-btn").onclick=async()=>{ try{await navigator.clipboard.writeText($("pix-copy").value); $("pix-copy-btn").textContent="PIX copiado!";}catch(e){$("pix-copy").select();document.execCommand("copy");} };
+  async function checkPayment(){
+    if(!currentTransaction) return;
+    try{
+      const r=await fetch("/api/check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({transactionId:currentTransaction})});
+      const data=await r.json(); if(!r.ok) throw new Error(data.error||"Falha ao consultar pagamento.");
+      if(data.paid){ clearInterval(pollTimer); $("pix-status").textContent="Pagamento confirmado! Abrindo WhatsApp...";
+        const msg=`Olá! Meu pagamento PIX foi confirmado. Pedido: ${selected.label}. Transação: ${currentTransaction}.`;
+        setTimeout(()=>window.location.href="https://wa.me/"+whatsappNumber+"?text="+encodeURIComponent(msg),1200);
+      } else $("pix-status").textContent="Status: "+data.status+" — aguardando pagamento...";
+    }catch(err){ $("pix-status").textContent=err.message; }
+  }
+</script>
+</body></html>
