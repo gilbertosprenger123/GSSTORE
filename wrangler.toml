@@ -6,3 +6,7 @@ compatibility_date = "2026-12-25"
 directory = "."
 binding = "ASSETS"
 not_found_handling = "single-page-application"
+[[d1_databases]]
+binding = "DB"
+database_name = "gsstore-pedidos"
+database_id = "02453e04-3635-4cea-8cba-0fa0ddda69c3"
