@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -8,10 +7,9 @@
 <title>GSSTORE | FATAL MOD - MOD RIO RISE</title>
 
 <style>
-:root{
+:root {
   --bg:#050914;
   --panel:#0b1428;
-  --panel2:#101e38;
   --blue:#168cff;
   --cyan:#00e5ff;
   --green:#16f5a0;
@@ -19,22 +17,38 @@
   --muted:#9aabc5;
   --line:#1b3458;
 }
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
+
+* {
+  box-sizing:border-box;
+}
+
+html {
+  scroll-behavior:smooth;
+}
+
+body {
   margin:0;
-  background:
-    radial-gradient(ellipse at 15% 0%,#063b7c55,transparent 38%),
-    radial-gradient(ellipse at 90% 30%,#005c7a22,transparent 35%),
-    var(--bg);
+  background:radial-gradient(ellipse at 15% 0%,#063b7c55,transparent 38%),
+  radial-gradient(ellipse at 90% 30%,#005c7a22,transparent 35%),var(--bg);
   color:var(--text);
   font-family:Arial,Helvetica,sans-serif;
 }
-a{color:inherit;text-decoration:none}
-button,input,select,textarea{font:inherit}
-.wrap{width:min(1100px,92%);margin:auto}
 
-header{
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,select,textarea {
+  font:inherit;
+}
+
+.wrap {
+  width:min(1100px,92%);
+  margin:auto;
+}
+
+header {
   border-bottom:1px solid #1b3458;
   background:#050914ed;
   backdrop-filter:blur(16px);
@@ -42,31 +56,42 @@ header{
   top:0;
   z-index:10;
 }
-.nav{
+
+.nav {
   min-height:74px;
   display:flex;
   align-items:center;
   justify-content:space-between;
   gap:18px;
 }
-.logo{
+
+.logo {
   font-size:2.15rem;
   font-style:italic;
   font-weight:1000;
   letter-spacing:-1.5px;
   text-shadow:0 0 20px #008cff66;
 }
-.logo span{
+
+.logo span {
   background:linear-gradient(90deg,#168cff,#00e5ff);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
 }
-nav{display:flex;gap:25px;color:var(--muted);font-size:.93rem}
-nav a{transition:.2s}
-nav a:hover{color:var(--cyan)}
 
-.btn{
+nav {
+  display:flex;
+  gap:25px;
+  color:var(--muted);
+  font-size:.93rem;
+}
+
+nav a:hover {
+  color:var(--cyan);
+}
+
+.btn {
   display:inline-flex;
   align-items:center;
   justify-content:center;
@@ -81,27 +106,36 @@ nav a:hover{color:var(--cyan)}
   transition:.2s;
   box-shadow:0 5px 22px #008cff26;
 }
-.btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
-.btn:disabled{opacity:.5;cursor:not-allowed;transform:none}
-.btn.secondary{
+
+.btn:hover {
+  transform:translateY(-2px);
+  filter:brightness(1.12);
+}
+
+.btn:disabled {
+  opacity:.5;
+  cursor:not-allowed;
+  transform:none;
+}
+
+.btn.secondary {
   background:#0c172b;
   color:var(--text);
   border:1px solid var(--cyan);
   box-shadow:none;
 }
 
-/* BANNER PRINCIPAL */
-.hero{
+.hero {
   position:relative;
   overflow:hidden;
   min-height:550px;
   padding:65px 0;
   border-bottom:1px solid #168cff55;
-  background:
-    radial-gradient(ellipse at 75% 45%,#087cff66,transparent 48%),
-    linear-gradient(110deg,#030817,#06152b 65%,#071b35);
+  background:radial-gradient(ellipse at 75% 45%,#087cff66,transparent 48%),
+  linear-gradient(110deg,#030817,#06152b 65%,#071b35);
 }
-.hero:before{
+
+.hero:before {
   content:"";
   position:absolute;
   width:480px;
@@ -112,7 +146,8 @@ nav a:hover{color:var(--cyan)}
   right:5%;
   top:0;
 }
-.hero-grid{
+
+.hero-grid {
   position:relative;
   display:grid;
   grid-template-columns:1.05fr .95fr;
@@ -120,8 +155,13 @@ nav a:hover{color:var(--cyan)}
   gap:20px;
   z-index:1;
 }
-.hero-copy{position:relative;z-index:2}
-.eyebrow{
+
+.hero-copy {
+  position:relative;
+  z-index:2;
+}
+
+.eyebrow {
   display:inline-flex;
   align-items:center;
   gap:8px;
@@ -135,38 +175,46 @@ nav a:hover{color:var(--cyan)}
   letter-spacing:1px;
   box-shadow:0 0 18px #008cff33;
 }
-h1{
+
+h1 {
   font-size:clamp(2.7rem,6vw,5rem);
   line-height:1.02;
   margin:25px 0 18px;
   letter-spacing:-2.5px;
   font-weight:1000;
 }
-h1 span{
+
+h1 span {
   display:block;
   background:linear-gradient(90deg,#168cff,#00e5ff);
   -webkit-background-clip:text;
   background-clip:text;
   color:transparent;
 }
-.hero p{
+
+.hero p {
   max-width:570px;
   margin:0 0 28px;
   color:#d4e4f9;
   font-size:1.08rem;
   line-height:1.75;
 }
-.hero-actions{display:flex;gap:13px;flex-wrap:wrap}
 
-/* ILUSTRAÇÃO ORIGINAL DO BANNER */
-.hero-art{
+.hero-actions {
+  display:flex;
+  gap:13px;
+  flex-wrap:wrap;
+}
+
+.hero-art {
   min-height:390px;
   position:relative;
   display:flex;
   align-items:center;
   justify-content:center;
 }
-.art-glow{
+
+.art-glow {
   position:absolute;
   width:330px;
   height:330px;
@@ -174,14 +222,18 @@ h1 span{
   background:#008cff55;
   filter:blur(65px);
 }
-.hero-art svg{
+
+.hero-art img {
   width:100%;
-  max-width:490px;
+  max-width:560px;
   height:auto;
   position:relative;
-  filter:drop-shadow(0 0 22px #008cff55);
+  object-fit:contain;
+  border-radius:18px;
+  filter:drop-shadow(0 0 25px #008cff66);
 }
-.art-caption{
+
+.art-caption {
   position:absolute;
   bottom:8px;
   right:10px;
@@ -191,7 +243,8 @@ h1 span{
   font-size:1.1rem;
   text-shadow:0 0 15px #008cff;
 }
-#resume-box{
+
+#resume-box {
   display:none;
   background:#0c1b31;
   border:1px solid var(--cyan);
@@ -201,26 +254,46 @@ h1 span{
   max-width:500px;
   box-shadow:0 0 25px #00e5ff18;
 }
-#resume-box p{color:var(--muted);font-size:.9rem}
-#resume-button{width:100%}
 
-section{padding:65px 0}
-.section-title{text-align:center;margin-bottom:35px}
-.section-title h2{
+#resume-box p {
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+#resume-button {
+  width:100%;
+}
+
+section {
+  padding:65px 0;
+}
+
+.section-title {
+  text-align:center;
+  margin-bottom:35px;
+}
+
+.section-title h2 {
   font-size:clamp(1.8rem,5vw,2.4rem);
   margin:0 0 12px;
   letter-spacing:-.7px;
   font-weight:1000;
   text-shadow:0 0 18px #168cff33;
 }
-.section-title p{color:var(--muted);margin:0;line-height:1.6}
 
-.cards{
+.section-title p {
+  color:var(--muted);
+  margin:0;
+  line-height:1.6;
+}
+
+.cards {
   display:grid;
   grid-template-columns:repeat(2,minmax(0,1fr));
   gap:22px;
 }
-.card{
+
+.card {
   background:linear-gradient(145deg,#101f39,#091225);
   border:2px solid #078cff;
   border-radius:20px;
@@ -233,7 +306,8 @@ section{padding:65px 0}
   min-height:340px;
   box-shadow:0 0 20px #078cff30;
 }
-.card:before{
+
+.card:before {
   content:"";
   position:absolute;
   width:180px;
@@ -244,47 +318,82 @@ section{padding:65px 0}
   background:#168cff20;
   filter:blur(20px);
 }
-.card:hover{
+
+.card:hover {
   transform:translateY(-4px);
   border-color:#00e5ff;
   box-shadow:0 15px 40px #007bff30;
 }
-.card.featured{
+
+.card.featured {
   border-color:var(--green);
   box-shadow:0 0 24px #16f5a033;
 }
-.tag{
+
+.tag {
   color:var(--cyan);
   font-size:.76rem;
   font-weight:900;
   letter-spacing:1.5px;
   text-transform:uppercase;
 }
-.card.featured .tag,.card.featured .price{color:var(--green)}
-.card h3{font-size:1.35rem;margin:13px 0 7px}
-.desc{
+
+.card.featured .tag,
+.card.featured .price {
+  color:var(--green);
+}
+
+.card h3 {
+  font-size:1.35rem;
+  margin:13px 0 7px;
+}
+
+.desc {
   color:var(--muted);
   font-size:.92rem;
   line-height:1.6;
   min-height:45px;
 }
-.price{
+
+.price {
   font-size:2.2rem;
   font-weight:1000;
   margin:20px 0 5px;
   letter-spacing:-1px;
   color:var(--cyan);
 }
-.price small{font-size:.85rem;color:var(--muted);font-weight:500}
-ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
-.card .btn{width:100%;margin-top:20px}
-.card.featured .btn{
+
+.price small {
+  font-size:.85rem;
+  color:var(--muted);
+  font-weight:500;
+}
+
+ul {
+  padding-left:20px;
+  color:var(--muted);
+  line-height:2;
+  flex:1;
+}
+
+.card .btn {
+  width:100%;
+  margin-top:20px;
+}
+
+.card.featured .btn {
   background:linear-gradient(100deg,#00d66f,#16f5a0);
   color:#001b10;
   border-color:#16f5a0;
 }
-.plan-label{margin-top:15px;color:var(--muted);font-size:.9rem}
-.plan-select{
+
+.plan-label {
+  margin-top:15px;
+  color:var(--muted);
+  font-size:.9rem;
+}
+
+.plan-select {
   width:100%;
   padding:15px;
   margin-top:9px;
@@ -294,8 +403,12 @@ ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
   border:1px solid var(--line);
   outline:none;
 }
-.plan-select:focus{border-color:var(--cyan)}
-.note{
+
+.plan-select:focus {
+  border-color:var(--cyan);
+}
+
+.note {
   text-align:center;
   color:var(--muted);
   font-size:.88rem;
@@ -306,12 +419,13 @@ ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
   padding:12px;
 }
 
-.steps{
+.steps {
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:18px;
 }
-.step{
+
+.step {
   background:linear-gradient(145deg,#0d1c34,#081225);
   border:1px solid #087cff88;
   padding:25px;
@@ -319,8 +433,13 @@ ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
   box-shadow:0 0 18px #087cff16;
   transition:.2s;
 }
-.step:hover{transform:translateY(-4px);border-color:var(--cyan)}
-.number{
+
+.step:hover {
+  transform:translateY(-4px);
+  border-color:var(--cyan);
+}
+
+.number {
   display:inline-flex;
   width:58px;
   height:58px;
@@ -334,10 +453,20 @@ ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
   text-shadow:0 0 15px #00e5ff55;
   box-shadow:0 0 18px #00e5ff55;
 }
-.step h3{margin:12px 0 9px}
-.step p{color:var(--muted);line-height:1.65;margin:0;font-size:.93rem}
 
-.history-box,.contact{
+.step h3 {
+  margin:12px 0 9px;
+}
+
+.step p {
+  color:var(--muted);
+  line-height:1.65;
+  margin:0;
+  font-size:.93rem;
+}
+
+.history-box,
+.contact {
   background:linear-gradient(145deg,#101f39,#091225);
   border:2px solid #078cff;
   border-radius:20px;
@@ -346,13 +475,15 @@ ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
   margin:auto;
   box-shadow:0 0 25px #078cff22;
 }
-.history-box label{
+
+.history-box label {
   display:block;
   margin:16px 0 7px;
   color:var(--muted);
   font-size:.9rem;
 }
-.history-box input{
+
+.history-box input {
   width:100%;
   padding:15px;
   border-radius:10px;
@@ -362,30 +493,61 @@ ul{padding-left:20px;color:var(--muted);line-height:2;flex:1}
   font-size:16px;
   outline:none;
 }
-.history-box input:focus{border-color:var(--cyan)}
-.history-box .btn{width:100%;margin-top:20px}
-#history-results{margin-top:22px}
-.order-result{
+
+.history-box input:focus {
+  border-color:var(--cyan);
+}
+
+.history-box .btn {
+  width:100%;
+  margin-top:20px;
+}
+
+#history-results {
+  margin-top:22px;
+}
+
+.order-result {
   border:1px solid var(--line);
   border-radius:14px;
   padding:18px;
   margin:13px 0;
   background:#071225;
 }
-.order-result p{margin:8px 0;color:var(--muted);line-height:1.5}
-.status-approved{color:var(--green)!important;font-weight:bold}
-.status-pending{color:#ffd166!important;font-weight:bold}
 
-.contact{text-align:center}
-.contact p{color:var(--muted);line-height:1.7}
-.contact .btn{
+.order-result p {
+  margin:8px 0;
+  color:var(--muted);
+  line-height:1.5;
+}
+
+.status-approved {
+  color:var(--green)!important;
+  font-weight:bold;
+}
+
+.status-pending {
+  color:#ffd166!important;
+  font-weight:bold;
+}
+
+.contact {
+  text-align:center;
+}
+
+.contact p {
+  color:var(--muted);
+  line-height:1.7;
+}
+
+.contact .btn {
   background:linear-gradient(100deg,#00d66f,#16f5a0);
   color:#001b10;
   border:0;
   margin-top:12px;
 }
 
-footer{
+footer {
   border-top:1px solid #078cff;
   padding:28px 0;
   color:var(--muted);
@@ -394,72 +556,155 @@ footer{
   margin-top:45px;
 }
 
-/* PAGAMENTO PIX */
-#pix-checkout{
+#pix-checkout {
   background:#020611ed!important;
   backdrop-filter:blur(12px);
 }
-#pix-checkout>div{
+
+#pix-checkout>div {
   background:linear-gradient(145deg,#101f39,#071225)!important;
   border:1px solid #168cff!important;
   border-radius:20px!important;
   box-shadow:0 20px 70px #0009,0 0 30px #008cff20;
 }
-#pix-checkout h2{color:var(--cyan)!important}
+
+#pix-checkout h2 {
+  color:var(--cyan)!important;
+}
+
 #pix-checkout input,
-#pix-checkout textarea{
+#pix-checkout textarea {
   background:#050b18!important;
   color:white!important;
   border:1px solid var(--line)!important;
   border-radius:10px!important;
   outline:none;
 }
+
 #pix-checkout input:focus,
-#pix-checkout textarea:focus{border-color:var(--cyan)!important}
-#pix-status{color:var(--cyan)}
-#pix-copy-btn{margin-top:5px}
-#pix-whatsapp{
+#pix-checkout textarea:focus {
+  border-color:var(--cyan)!important;
+}
+
+#pix-status {
+  color:var(--cyan);
+}
+
+#pix-copy-btn {
+  margin-top:5px;
+}
+
+#pix-whatsapp {
   background:linear-gradient(100deg,#12d875,#00f0a0);
   border:0;
 }
-#pix-error{line-height:1.5}
 
-@media(max-width:760px){
-  nav{display:none}
-  .nav{min-height:65px}
-  .logo{font-size:1.65rem}
-  .nav>.btn{padding:11px 14px;font-size:.85rem}
-  .hero{padding:42px 0 35px;text-align:center}
-  .hero-grid{grid-template-columns:1fr;gap:5px}
-  .hero-copy{order:1}
-  .hero-art{order:2;min-height:260px}
-  .hero-art svg{max-width:340px}
-  .art-caption{right:50%;transform:translateX(50%);bottom:0}
-  .hero p{font-size:1rem;margin-left:auto;margin-right:auto}
-  .hero-actions{justify-content:center}
-  .hero h1{font-size:2.8rem}
-  .cards,.steps{grid-template-columns:1fr}
-  section{padding:48px 0}
-  .card{padding:23px}
-  .history-box,.contact{padding:21px}
+#pix-error {
+  line-height:1.5;
 }
-@media(max-width:380px){
-  .hero h1{font-size:2.35rem}
-  .hero-actions .btn{width:100%}
+
+@media(max-width:760px) {
+  nav {
+    display:none;
+  }
+
+  .nav {
+    min-height:65px;
+  }
+
+  .logo {
+    font-size:1.65rem;
+  }
+
+  .nav>.btn {
+    padding:11px 14px;
+    font-size:.85rem;
+  }
+
+  .hero {
+    padding:42px 0 35px;
+    text-align:center;
+  }
+
+  .hero-grid {
+    grid-template-columns:1fr;
+    gap:5px;
+  }
+
+  .hero-copy {
+    order:1;
+  }
+
+  .hero-art {
+    order:2;
+    min-height:260px;
+  }
+
+  .hero-art img {
+    max-width:390px;
+  }
+
+  .art-caption {
+    right:50%;
+    transform:translateX(50%);
+    bottom:0;
+  }
+
+  .hero p {
+    font-size:1rem;
+    margin-left:auto;
+    margin-right:auto;
+  }
+
+  .hero-actions {
+    justify-content:center;
+  }
+
+  .hero h1 {
+    font-size:2.8rem;
+  }
+
+  .cards,
+  .steps {
+    grid-template-columns:1fr;
+  }
+
+  section {
+    padding:48px 0;
+  }
+
+  .card {
+    padding:23px;
+  }
+
+  .history-box,
+  .contact {
+    padding:21px;
+  }
+}
+
+@media(max-width:380px) {
+  .hero h1 {
+    font-size:2.35rem;
+  }
+
+  .hero-actions .btn {
+    width:100%;
+  }
 }
 </style>
-</head>
-
-<body>
+</head><body>
 
 <header>
   <div class="wrap nav">
     <a class="logo" href="#">GS<span>STORE</span></a>
+
     <nav>
       <a href="#planos">Planos</a>
       <a href="#como-comprar">Como comprar</a>
       <a href="#historico">Minhas compras</a>
     </nav>
+
     <a class="btn" href="#planos">🛒 Ver planos</a>
   </div>
 </header>
@@ -485,98 +730,26 @@ footer{
 
       <div class="hero-actions">
         <a class="btn" href="#planos">⚡ Ver planos e preços</a>
-        <a class="btn secondary" href="#historico">📋 Consultar minhas compras</a>
+        <a class="btn secondary" href="#historico">
+          📋 Consultar minhas compras
+        </a>
       </div>
 
       <div id="resume-box">
         <strong>Você tem um pagamento em acompanhamento.</strong>
         <p id="resume-label"></p>
-        <button class="btn" id="resume-button">Retomar acompanhamento</button>
+        <button class="btn" id="resume-button">
+          Retomar acompanhamento
+        </button>
       </div>
     </div>
 
-    <div class="hero-art" aria-label="Ilustração de personagem e cidade">
+    <div class="hero-art" aria-label="Banner ilustrado GSSTORE">
       <div class="art-glow"></div>
-      <svg viewBox="0 0 520 440" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Personagem urbano em cenário de cidade neon">
-        <defs>
-          <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#092d5c"/>
-            <stop offset="1" stop-color="#020817"/>
-          </linearGradient>
-          <linearGradient id="jacket" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#168cff"/>
-            <stop offset="1" stop-color="#071b3a"/>
-          </linearGradient>
-          <linearGradient id="skin" x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0" stop-color="#e6a878"/>
-            <stop offset="1" stop-color="#995b42"/>
-          </linearGradient>
-          <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
-            <stop offset="0" stop-color="#168cff"/>
-            <stop offset="1" stop-color="#00e5ff"/>
-          </linearGradient>
-        </defs>
-
-        <ellipse cx="270" cy="395" rx="215" ry="25" fill="#008cff" opacity=".18"/>
-
-        <!-- Cidade ao fundo -->
-        <path d="M0 290V170H42V220H75V135H120V230H150V180H190V290Z" fill="#081d3b" stroke="#087cff" stroke-opacity=".4"/>
-        <path d="M310 290V180H350V125H400V195H430V145H480V290Z" fill="#081d3b" stroke="#087cff" stroke-opacity=".5"/>
-        <path d="M0 290H520" stroke="#168cff" stroke-width="3" opacity=".8"/>
-
-        <g fill="#00dfff" opacity=".75">
-          <rect x="14" y="190" width="9" height="15"/>
-          <rect x="50" y="235" width="9" height="15"/>
-          <rect x="87" y="155" width="9" height="15"/>
-          <rect x="107" y="185" width="9" height="15"/>
-          <rect x="326" y="205" width="9" height="15"/>
-          <rect x="365" y="150" width="9" height="15"/>
-          <rect x="390" y="170" width="9" height="15"/>
-          <rect x="450" y="170" width="9" height="15"/>
-          <rect x="475" y="205" width="9" height="15"/>
-        </g>
-
-        <!-- Elementos de luz -->
-        <path d="M25 310L160 285M350 285L500 310" stroke="#00e5ff" stroke-width="2" opacity=".6"/>
-        <circle cx="420" cy="65" r="35" fill="#087cff" opacity=".12"/>
-        <circle cx="420" cy="65" r="22" fill="none" stroke="#00e5ff" opacity=".5"/>
-
-        <!-- Corpo do personagem -->
-        <path d="M160 400L178 285Q195 250 245 250Q305 250 330 290L365 400Z" fill="url(#jacket)" stroke="#168cff" stroke-width="3"/>
-        <path d="M210 265L245 310L280 265L300 400H190Z" fill="#07162c"/>
-        <path d="M210 265L245 310L230 400H190Z" fill="#0b2445"/>
-        <path d="M280 265L245 310L270 400H300Z" fill="#123b6b"/>
-
-        <!-- Pescoço -->
-        <path d="M224 218L225 260Q245 280 267 258L264 210Z" fill="url(#skin)"/>
-
-        <!-- Cabeça -->
-        <path d="M198 140Q198 90 246 88Q298 91 294 155L285 215Q270 248 243 244Q211 235 202 194Z" fill="url(#skin)" stroke="#8a533f" stroke-width="2"/>
-
-        <!-- Cabelo -->
-        <path d="M197 154Q178 105 215 78Q255 49 288 82Q312 105 295 158L282 130L270 115L245 123L218 112L205 142Z" fill="#10131d" stroke="#168cff" stroke-width="3"/>
-        <path d="M205 112Q233 80 282 94" fill="none" stroke="#28374c" stroke-width="8"/>
-
-        <!-- Rosto -->
-        <path d="M214 169Q225 160 238 169" stroke="#33251f" stroke-width="4" fill="none"/>
-        <path d="M260 169Q273 160 284 169" stroke="#33251f" stroke-width="4" fill="none"/>
-        <path d="M219 183Q228 178 238 183" stroke="#101827" stroke-width="5" stroke-linecap="round"/>
-        <path d="M263 183Q273 178 281 183" stroke="#101827" stroke-width="5" stroke-linecap="round"/>
-        <path d="M248 181L242 199L254 201" stroke="#8a533f" stroke-width="3" fill="none"/>
-        <path d="M231 216Q249 226 269 214" stroke="#512e29" stroke-width="4" fill="none" stroke-linecap="round"/>
-
-        <!-- Jaqueta e detalhes -->
-        <path d="M181 290L150 330L175 350L207 310" fill="#102e54" stroke="#168cff" stroke-width="3"/>
-        <path d="M310 290L347 328L328 351L296 311" fill="#102e54" stroke="#168cff" stroke-width="3"/>
-        <path d="M244 310V385" stroke="#00e5ff" stroke-width="3" opacity=".8"/>
-        <path d="M205 280L225 299L210 330L190 300Z" fill="#00e5ff" opacity=".6"/>
-        <path d="M280 280L265 300L282 330L300 300Z" fill="#00e5ff" opacity=".6"/>
-        <path d="M205 345H225M270 345H290" stroke="#00e5ff" stroke-width="3"/>
-
-        <!-- Brilho frontal -->
-        <path d="M160 400L178 285Q195 250 245 250Q305 250 330 290L365 400" fill="none" stroke="url(#neon)" stroke-width="3"/>
-        <path d="M195 390L210 365M300 390L285 365" stroke="#00e5ff" stroke-width="3" opacity=".7"/>
-      </svg>
+      <img
+        src="./gsstore-banner.png"
+        alt="Arte ilustrada da GSSTORE com personagem e cidade ao fundo"
+      >
       <div class="art-caption">RIO RISE</div>
     </div>
 
@@ -585,19 +758,29 @@ footer{
 
 <section id="planos">
   <div class="wrap">
+
     <div class="section-title">
       <h2>Planos FATAL MOD</h2>
       <p>Escolha seu plano MOD RIO RISE.</p>
     </div>
 
     <div class="cards">
+
       <article class="card">
         <span class="tag">🔵 Individual</span>
+
         <h3>1 acesso · 1 dispositivo</h3>
-        <p class="desc">Planos individuais com diferentes períodos de acesso.</p>
+
+        <p class="desc">
+          Planos individuais com diferentes períodos de acesso.
+        </p>
+
         <div class="price">A partir de R$ 21,70</div>
 
-        <label class="plan-label" for="individual-plan">Escolha o período:</label>
+        <label class="plan-label" for="individual-plan">
+          Escolha o período:
+        </label>
+
         <select class="plan-select" id="individual-plan">
           <option value="1 dia — R$ 21,70">1 dia — R$ 21,70</option>
           <option value="7 dias — R$ 41,70">7 dias — R$ 41,70</option>
@@ -605,192 +788,326 @@ footer{
           <option value="30 dias — R$ 101,70">30 dias — R$ 101,70</option>
         </select>
 
-        <button class="btn order" data-base="Plano individual — 1 dispositivo" data-select="individual-plan">
+        <button
+          class="btn order"
+          data-base="Plano individual — 1 dispositivo"
+          data-select="individual-plan"
+        >
           🛒 Escolher este plano
         </button>
       </article>
 
       <article class="card featured">
         <span class="tag">🟢 Multiacesso</span>
+
         <h3>5 acessos · até 5 dispositivos</h3>
-        <p class="desc">Uma opção para utilizar em até cinco dispositivos.</p>
+
+        <p class="desc">
+          Uma opção para utilizar em até cinco dispositivos.
+        </p>
+
         <div class="price">A partir de R$ 100,70</div>
+
         <ul>
           <li>15 dias — R$ 100,70</li>
           <li>30 dias — R$ 150,70</li>
           <li>Até 5 dispositivos</li>
         </ul>
 
-        <label class="plan-label" for="multi-plan">Escolha o período:</label>
+        <label class="plan-label" for="multi-plan">
+          Escolha o período:
+        </label>
+
         <select class="plan-select" id="multi-plan">
           <option value="15 dias — R$ 100,70">15 dias — R$ 100,70</option>
           <option value="30 dias — R$ 150,70">30 dias — R$ 150,70</option>
         </select>
 
-        <button class="btn order" data-base="Plano 5 acessos — até 5 dispositivos" data-select="multi-plan">
+        <button
+          class="btn order"
+          data-base="Plano 5 acessos — até 5 dispositivos"
+          data-select="multi-plan"
+        >
           🛒 Escolher este plano
         </button>
       </article>
+
     </div>
 
-    <p class="note">💠 Pagamento via PIX. O acesso é liberado após a confirmação do pagamento.</p>
+    <p class="note">
+      💠 Pagamento via PIX. O acesso é liberado após a confirmação do pagamento.
+    </p>
+
   </div>
 </section>
 
 <section id="como-comprar">
   <div class="wrap">
+
     <div class="section-title">
       <h2>Como comprar</h2>
       <p>É simples e rápido.</p>
     </div>
 
     <div class="steps">
+
       <div class="step">
         <div class="number">01</div>
         <h3>🛒 Escolha seu plano</h3>
-        <p>Selecione o período e informe seus dados para gerar o PIX.</p>
+        <p>
+          Selecione o período e informe seus dados para gerar o PIX.
+        </p>
       </div>
+
       <div class="step">
         <div class="number">02</div>
         <h3>💠 Faça o pagamento</h3>
-        <p>Pague pelo aplicativo do seu banco e aguarde a confirmação.</p>
+        <p>
+          Pague pelo aplicativo do seu banco e aguarde a confirmação.
+        </p>
       </div>
+
       <div class="step">
         <div class="number">03</div>
         <h3>✅ Receba seu acesso</h3>
-        <p>Depois da aprovação, fale com a GSSTORE pelo WhatsApp.</p>
+        <p>
+          Depois da aprovação, fale com a GSSTORE pelo WhatsApp.
+        </p>
       </div>
+
     </div>
   </div>
 </section>
 
 <section id="historico">
   <div class="wrap">
+
     <div class="section-title">
       <h2>Consultar minhas compras</h2>
       <p>Informe o mesmo nome e CPF utilizados na compra.</p>
     </div>
 
     <div class="history-box">
+
       <form id="history-form">
+
         <label for="history-name">Nome do comprador</label>
-        <input id="history-name" type="text" maxlength="100" autocomplete="name" required placeholder="Seu nome completo">
+        <input
+          id="history-name"
+          type="text"
+          maxlength="100"
+          autocomplete="name"
+          required
+          placeholder="Seu nome completo"
+        >
 
         <label for="history-cpf">CPF do comprador</label>
-        <input id="history-cpf" type="text" inputmode="numeric" maxlength="14" required placeholder="Digite seu CPF">
+        <input
+          id="history-cpf"
+          type="text"
+          inputmode="numeric"
+          maxlength="14"
+          required
+          placeholder="Digite seu CPF"
+        >
 
-        <button class="btn" id="history-button" type="submit">🔎 Consultar compras</button>
+        <button class="btn" id="history-button" type="submit">
+          🔎 Consultar compras
+        </button>
+
       </form>
+
       <div id="history-results" aria-live="polite"></div>
+
     </div>
   </div>
 </section>
 
 <section id="contato">
   <div class="wrap">
+
     <div class="contact">
       <span class="eyebrow">ATENDIMENTO GSSTORE</span>
+
       <h2>🎧 Precisa de ajuda?</h2>
+
       <p>
-        Após a confirmação do pagamento, o botão para falar com a GSSTORE
-        será liberado na tela do pedido ou no seu histórico de compras.
+        Após a confirmação do pagamento, o botão para falar
+        com a GSSTORE será liberado na tela do pedido ou no
+        seu histórico de compras.
       </p>
-      <a class="btn" href="https://wa.me/5551996237921" target="_blank" rel="noopener">
+
+      <a
+        class="btn"
+        href="https://wa.me/5551996237921"
+        target="_blank"
+        rel="noopener"
+      >
         WhatsApp GSSTORE
       </a>
     </div>
+
   </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="wrap">© 2026 GSSTORE. Todos os direitos reservados.</div>
-</footer>
-
-<script>
+  <div class="wrap">
+    © 2026 GSSTORE. Todos os direitos reservados.
+  </div>
+</footer><script>
 const whatsappNumber = "5551996237921";
 const STORAGE_KEY = "gsstore_pending_order";
 
 const checkout = document.createElement("div");
 checkout.id = "pix-checkout";
-checkout.style.cssText = "display:none;position:fixed;inset:0;background:#000c;z-index:20;overflow:auto;padding:20px";
+
+checkout.style.cssText =
+  "display:none;position:fixed;inset:0;background:#000c;z-index:20;overflow:auto;padding:20px";
 
 checkout.innerHTML = `
 <div style="max-width:460px;margin:5vh auto;background:#071426;color:#fff;border:1px solid #168cff;border-radius:18px;padding:24px;font-family:Arial">
+
 <button id="pix-close" style="float:right;background:none;color:#fff;border:0;font-size:25px;cursor:pointer">×</button>
+
 <h2 style="color:#00e5ff">Finalizar pedido FATAL MOD</h2>
+
 <div id="pix-form">
+
 <p id="pix-plan-label"></p>
+
 <label>Seu nome</label>
 <input id="pix-name" autocomplete="name" style="display:block;width:100%;padding:13px;margin:7px 0 14px;border-radius:8px">
+
 <label>CPF do pagador</label>
 <input id="pix-cpf" inputmode="numeric" maxlength="14" placeholder="Somente números" style="display:block;width:100%;padding:13px;margin:7px 0 14px;border-radius:8px">
-<button id="pix-generate" class="btn" style="width:100%">Gerar PIX</button>
+
+<button id="pix-generate" class="btn" style="width:100%">
+Gerar PIX
+</button>
+
 </div>
+
 <div id="pix-result" style="display:none;text-align:center">
+
 <p id="pix-status">Aguardando pagamento...</p>
+
 <img id="pix-qr" alt="QR Code PIX" style="width:230px;max-width:100%;background:white;padding:8px;border-radius:10px">
+
 <textarea id="pix-copy" readonly style="width:100%;min-height:90px;margin:12px 0;padding:10px"></textarea>
-<button id="pix-copy-btn" class="btn" style="width:100%">Copiar PIX copia e cola</button>
-<button id="pix-whatsapp" class="btn" style="display:none;width:100%;margin-top:12px">Falar no WhatsApp e receber meu acesso</button>
-<p style="color:#9aabc5;font-size:13px">A confirmação é consultada automaticamente. Você também pode acompanhar pelo histórico de compras.</p>
+
+<button id="pix-copy-btn" class="btn" style="width:100%">
+Copiar PIX copia e cola
+</button>
+
+<button id="pix-whatsapp" class="btn" style="display:none;width:100%;margin-top:12px">
+Falar no WhatsApp e receber meu acesso
+</button>
+
+<p style="color:#9aabc5;font-size:13px">
+A confirmação é consultada automaticamente. Você também pode acompanhar pelo histórico de compras.
+</p>
+
 </div>
+
 <p id="pix-error" style="color:#ff7777"></p>
-</div>`;
+
+</div>
+`;
 
 document.body.appendChild(checkout);
 
 let selected = null;
 let currentTransaction = null;
 let pollTimer = null;
+
 const $ = id => document.getElementById(id);
 
+
+// Salvar pedido para acompanhar depois
 function salvarPedido() {
   if (!currentTransaction || !selected) return;
-  localStorage.setItem(STORAGE_KEY, JSON.stringify({
-    transactionId: currentTransaction,
-    label: selected.label,
-    planId: selected.planId
-  }));
+
+  localStorage.setItem(
+    STORAGE_KEY,
+    JSON.stringify({
+      transactionId: currentTransaction,
+      label: selected.label,
+      planId: selected.planId
+    })
+  );
 }
 
+
+// Abrir WhatsApp
 function abrirWhatsApp(label, transactionId) {
-  const msg = `Olá! Meu pagamento PIX foi confirmado. Pedido: ${label}. Transação: ${transactionId}. Gostaria de receber meu acesso.`;
-  window.open("https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(msg), "_blank");
+  const msg =
+    `Olá! Meu pagamento PIX foi confirmado. Pedido: ${label}. Transação: ${transactionId}. Gostaria de receber meu acesso.`;
+
+  window.open(
+    "https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(msg),
+    "_blank"
+  );
 }
 
+
+// Liberar WhatsApp após aprovação
 function liberarWhatsApp() {
-  $("pix-status").textContent = "Pagamento aprovado! Seu pedido foi confirmado.";
+  $("pix-status").textContent =
+    "Pagamento aprovado! Seu pedido foi confirmado.";
+
   $("pix-whatsapp").style.display = "flex";
-  $("pix-whatsapp").onclick = () => abrirWhatsApp(selected.label, currentTransaction);
+
+  $("pix-whatsapp").onclick = () =>
+    abrirWhatsApp(selected.label, currentTransaction);
+
   if (pollTimer) clearInterval(pollTimer);
 }
 
+
+// Fechar janela PIX
 function closeCheckout() {
   checkout.style.display = "none";
+
   if (pollTimer) clearInterval(pollTimer);
 }
 
 $("pix-close").onclick = closeCheckout;
 
+
+// Seleção dos planos
 document.querySelectorAll("button.order").forEach(button => {
+
   button.addEventListener("click", () => {
+
     const select = document.getElementById(button.dataset.select);
     const planText = select.value;
-    const match = planText.match(/(1 dia|7 dias|15 dias|30 dias).*R\$\s*([0-9.,]+)/i);
-    const price = match ? Number(match[2].replace(/\./g, "").replace(",", ".")) : 0;
+
+    const match = planText.match(
+      /(1 dia|7 dias|15 dias|30 dias).*R\$\s*([0-9.,]+)/i
+    );
+
+    const price = match
+      ? Number(match[2].replace(/\./g, "").replace(",", "."))
+      : 0;
 
     let planId;
+
     if (button.dataset.select === "individual-plan") {
+
       planId = ({
         "1 dia": "individual_1",
         "7 dias": "individual_7",
         "15 dias": "individual_15",
         "30 dias": "individual_30"
       })[planText.split(" — ")[0]];
+
     } else {
-      planId = planText.startsWith("15 dias") ? "multi_15" : "multi_30";
+
+      planId = planText.startsWith("15 dias")
+        ? "multi_15"
+        : "multi_30";
     }
 
     selected = {
@@ -800,22 +1117,36 @@ document.querySelectorAll("button.order").forEach(button => {
     };
 
     currentTransaction = null;
-    $("pix-plan-label").textContent = selected.label + " | R$ " + price.toFixed(2).replace(".", ",");
+
+    $("pix-plan-label").textContent =
+      selected.label + " | R$ " + price.toFixed(2).replace(".", ",");
+
     $("pix-form").style.display = "block";
     $("pix-result").style.display = "none";
     $("pix-error").textContent = "";
     $("pix-whatsapp").style.display = "none";
+
     checkout.style.display = "block";
+
   });
+
 });
 
+
+// Gerar PIX
 $("pix-generate").onclick = async () => {
+
   $("pix-error").textContent = "";
+
   const payerName = $("pix-name").value.trim();
+
   const payerDocument = $("pix-cpf").value.replace(/\D/g, "");
 
   if (payerName.length < 2 || payerDocument.length !== 11) {
-    $("pix-error").textContent = "Informe seu nome e CPF com 11 números.";
+
+    $("pix-error").textContent =
+      "Informe seu nome e CPF com 11 números.";
+
     return;
   }
 
@@ -823,9 +1154,12 @@ $("pix-generate").onclick = async () => {
   $("pix-generate").textContent = "Gerando PIX...";
 
   try {
+
     const r = await fetch("/api/create", {
       method: "POST",
-      headers: {"Content-Type": "application/json"},
+      headers: {
+        "Content-Type": "application/json"
+      },
       body: JSON.stringify({
         planId: selected.planId,
         payerName,
@@ -834,181 +1168,305 @@ $("pix-generate").onclick = async () => {
     });
 
     const data = await r.json();
-    if (!r.ok) throw new Error(data.error || "Não foi possível gerar o PIX.");
+
+    if (!r.ok) {
+      throw new Error(
+        data.error || "Não foi possível gerar o PIX."
+      );
+    }
 
     currentTransaction = data.transactionId;
+
     salvarPedido();
 
     $("pix-form").style.display = "none";
     $("pix-result").style.display = "block";
+
     $("pix-copy").value = data.copyPaste || "";
+
     $("pix-qr").style.display = "block";
 
     if (data.qrCodeBase64) {
+
       $("pix-qr").src = data.qrCodeBase64;
+
     } else if (data.qrcodeUrl) {
+
       $("pix-qr").src = data.qrcodeUrl;
+
     } else {
+
       $("pix-qr").style.display = "none";
     }
 
-    $("pix-status").textContent = "PIX gerado. Aguardando confirmação do banco...";
+    $("pix-status").textContent =
+      "PIX gerado. Aguardando confirmação do banco...";
+
     $("pix-whatsapp").style.display = "none";
 
     if (pollTimer) clearInterval(pollTimer);
+
     pollTimer = setInterval(checkPayment, 5000);
+
     checkPayment();
 
   } catch (err) {
+
     $("pix-error").textContent = err.message;
+
   } finally {
+
     $("pix-generate").disabled = false;
     $("pix-generate").textContent = "Gerar PIX";
   }
 };
 
+
+// Copiar PIX
 $("pix-copy-btn").onclick = async () => {
+
   try {
-    await navigator.clipboard.writeText($("pix-copy").value);
+
+    await navigator.clipboard.writeText(
+      $("pix-copy").value
+    );
+
     $("pix-copy-btn").textContent = "PIX copiado!";
+
   } catch (e) {
+
     $("pix-copy").select();
+
     document.execCommand("copy");
+
     $("pix-copy-btn").textContent = "PIX copiado!";
   }
 };
 
+
+// Consultar pagamento
 async function checkPayment() {
+
   if (!currentTransaction) return;
 
   try {
+
     const r = await fetch("/api/check", {
       method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({transactionId: currentTransaction})
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        transactionId: currentTransaction
+      })
     });
 
     const data = await r.json();
-    if (!r.ok) throw new Error(data.error || "Falha ao consultar pagamento.");
+
+    if (!r.ok) {
+      throw new Error(
+        data.error || "Falha ao consultar pagamento."
+      );
+    }
 
     if (data.paid) {
+
       liberarWhatsApp();
+
     } else {
-      $("pix-status").textContent = "Status: " + data.status + " — aguardando pagamento...";
+
+      $("pix-status").textContent =
+        "Status: " + data.status + " — aguardando pagamento...";
     }
+
   } catch (err) {
+
     $("pix-status").textContent = err.message;
   }
 }
 
+
+// Retomar pedido pendente
 function retomarPedido() {
+
   try {
-    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+
+    const saved = JSON.parse(
+      localStorage.getItem(STORAGE_KEY) || "null"
+    );
+
     if (!saved || !saved.transactionId) return;
 
     currentTransaction = saved.transactionId;
+
     selected = {
       planId: saved.planId,
       label: saved.label
     };
 
     $("resume-box").style.display = "block";
+
     $("resume-label").textContent = saved.label;
 
     $("resume-button").onclick = () => {
+
       $("pix-form").style.display = "none";
       $("pix-result").style.display = "block";
+
       $("pix-copy").value = "";
       $("pix-qr").style.display = "none";
       $("pix-whatsapp").style.display = "none";
-      $("pix-status").textContent = "Consultando seu pagamento...";
+
+      $("pix-status").textContent =
+        "Consultando seu pagamento...";
+
       checkout.style.display = "block";
 
       if (pollTimer) clearInterval(pollTimer);
+
       checkPayment();
+
       pollTimer = setInterval(checkPayment, 5000);
     };
+
   } catch (e) {
+
     localStorage.removeItem(STORAGE_KEY);
   }
 }
 
+
+// Histórico de compras
 $("history-form").addEventListener("submit", async event => {
+
   event.preventDefault();
 
   const name = $("history-name").value.trim();
+
   const cpf = $("history-cpf").value.replace(/\D/g, "");
+
   const button = $("history-button");
+
   const results = $("history-results");
 
   if (name.length < 2 || cpf.length !== 11) {
-    results.textContent = "Informe seu nome e CPF corretamente.";
+
+    results.textContent =
+      "Informe seu nome e CPF corretamente.";
+
     return;
   }
 
   button.disabled = true;
   button.textContent = "Consultando...";
+
   results.textContent = "Buscando suas compras...";
 
   try {
+
     const r = await fetch("/api/history", {
       method: "POST",
-      headers: {"Content-Type": "application/json"},
-      body: JSON.stringify({name, cpf})
+      headers: {
+        "Content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        name,
+        cpf
+      })
     });
 
     const data = await r.json();
-    if (!r.ok) throw new Error(data.error || "Não foi possível consultar.");
+
+    if (!r.ok) {
+      throw new Error(
+        data.error || "Não foi possível consultar."
+      );
+    }
 
     results.replaceChildren();
 
     if (!data.pedidos || data.pedidos.length === 0) {
-      results.textContent = "Nenhuma compra encontrada com esse nome e CPF.";
+
+      results.textContent =
+        "Nenhuma compra encontrada com esse nome e CPF.";
+
       return;
     }
 
     data.pedidos.forEach(pedido => {
+
       const card = document.createElement("div");
+
       card.className = "order-result";
 
       const plan = document.createElement("strong");
+
       plan.textContent = pedido.plano;
 
       const amount = document.createElement("p");
-      amount.textContent = "Valor: R$ " + Number(pedido.valor).toFixed(2).replace(".", ",");
+
+      amount.textContent =
+        "Valor: R$ " +
+        Number(pedido.valor).toFixed(2).replace(".", ",");
 
       const date = document.createElement("p");
-      date.textContent = "Data: " + (pedido.data || "Não informada");
+
+      date.textContent =
+        "Data: " + (pedido.data || "Não informada");
 
       const status = document.createElement("p");
-      const aprovado = String(pedido.status).toUpperCase() === "COMPLETO";
-      status.textContent = aprovado ? "Pagamento APROVADO" : "Pagamento PENDENTE";
-      status.className = aprovado ? "status-approved" : "status-pending";
+
+      const aprovado =
+        String(pedido.status).toUpperCase() === "COMPLETO";
+
+      status.textContent = aprovado
+        ? "Pagamento APROVADO"
+        : "Pagamento PENDENTE";
+
+      status.className = aprovado
+        ? "status-approved"
+        : "status-pending";
 
       card.append(plan, amount, date, status);
 
       if (aprovado) {
+
         const contact = document.createElement("button");
+
         contact.className = "btn";
-        contact.textContent = "Falar no WhatsApp e receber meu acesso";
+
+        contact.textContent =
+          "Falar no WhatsApp e receber meu acesso";
+
         contact.style.width = "100%";
         contact.style.marginTop = "10px";
-        contact.onclick = () => abrirWhatsApp(pedido.plano, "Compra aprovada");
+
+        contact.onclick = () =>
+          abrirWhatsApp(pedido.plano, "Compra aprovada");
+
         card.appendChild(contact);
       }
 
       results.appendChild(card);
+
     });
 
   } catch (err) {
+
     results.textContent = err.message;
+
   } finally {
+
     button.disabled = false;
     button.textContent = "Consultar compras";
   }
+
 });
 
+
+// Iniciar verificação de pedido salvo
 retomarPedido();
+
 </script>
 
 </body>
