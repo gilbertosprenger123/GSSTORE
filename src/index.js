@@ -1,11 +1,11 @@
 
 const PLANS = {
-  individual_1: { name: "Plano individual — 1 dispositivo — 1 dia", amount: 20.00 },
-  individual_7: { name: "Plano individual — 1 dispositivo — 7 dias", amount: 40.00 },
-  individual_15: { name: "Plano individual — 1 dispositivo — 15 dias", amount: 70.00 },
-  individual_30: { name: "Plano individual — 1 dispositivo — 30 dias", amount: 100.00 },
-  multi_15: { name: "Plano 5 acessos — até 5 dispositivos — 15 dias", amount: 99.00 },
-  multi_30: { name: "Plano 5 acessos — até 5 dispositivos — 30 dias", amount: 149.00 }
+  individual_1: { name: "Plano individual — 1 dispositivo — 1 dia", amount: 21.70 },
+  individual_7: { name: "Plano individual — 1 dispositivo — 7 dias", amount: 41.70 },
+  individual_15: { name: "Plano individual — 1 dispositivo — 15 dias", amount: 71.70 },
+  individual_30: { name: "Plano individual — 1 dispositivo — 30 dias", amount: 101.70 },
+  multi_15: { name: "Plano 5 acessos — até 5 dispositivos — 15 dias", amount: 100.70 },
+  multi_30: { name: "Plano 5 acessos — até 5 dispositivos — 30 dias", amount: 150.70 }
 };
 
 const cors = {
